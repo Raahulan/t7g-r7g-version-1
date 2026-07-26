@@ -1,0 +1,2 @@
+Add verified manufacturing outputs here only after completing
+ERC, DRC, footprint, clearance, board-outline, and fabrication checks.

@@ -1,0 +1,6 @@
+Add the original R7G Version 1 KiCad project files here.
+
+Recommended files:
+- R7G_V1.kicad_pro
+- R7G_V1.kicad_sch
+- R7G_V1.kicad_pcb

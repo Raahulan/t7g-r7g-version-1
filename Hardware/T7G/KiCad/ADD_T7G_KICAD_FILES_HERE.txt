@@ -1,0 +1,6 @@
+Add the original T7G Version 1 KiCad project files here.
+
+Recommended files:
+- T7G_V1.kicad_pro
+- T7G_V1.kicad_sch
+- T7G_V1.kicad_pcb

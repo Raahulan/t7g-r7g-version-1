@@ -1,0 +1,2 @@
+Place any custom KiCad symbol libraries, footprint libraries,
+3D models, and library tables used by both boards in this folder.
